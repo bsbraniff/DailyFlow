@@ -40,7 +40,7 @@ Antes de instalar el proyecto necesitas:
 **1. Clonar el repositorio**
 
 ```bash
-git clone https://github.com/TU-USUARIO/DailyFlow.git
+git clone https://github.com/bsbraniff/DailyFlow.git
 ```
 
 **2. Ingresar al directorio**
