@@ -1,0 +1,755 @@
+
+/* =========================================
+   TASKFLOW — CUSTOM PRODUCT DESIGN
+   Marfil / Carbón / Coral
+========================================= */
+
+.taskflow-page {
+  --background: #f7f6f2;
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.taskflow-content {
+  --background: #f7f6f2;
+  --color: #24231f;
+}
+
+.taskflow-content::part(background) {
+  background: #f7f6f2;
+}
+
+/* HEADER */
+
+.taskflow-header {
+  box-shadow: none !important;
+}
+
+.taskflow-toolbar {
+  --background: #f7f6f2;
+  --color: #24231f;
+  --border-color: #e8e5dd;
+  --min-height: 76px;
+  --padding-start: 24px;
+  --padding-end: 24px;
+  border-bottom: 1px solid #e8e5dd;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #e66d4c;
+  color: white;
+  font-size: 19px;
+}
+
+.brand-title {
+  position: static;
+  padding: 0;
+  color: #24231f;
+  font-size: 22px;
+  font-weight: 850;
+  letter-spacing: -1.2px;
+}
+
+.header-label {
+  color: #929087;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* MAIN LAYOUT */
+
+.taskflow-container {
+  width: 100%;
+  max-width: 790px;
+  margin: 0 auto;
+  padding: 52px 26px 65px;
+}
+
+/* HERO */
+
+.welcome-section {
+  margin-bottom: 44px;
+}
+
+.eyebrow,
+.section-index {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8a887e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e66d4c;
+}
+
+.welcome-section h1 {
+  margin: 25px 0 17px;
+  color: #24231f;
+  font-size: clamp(38px, 6.5vw, 57px);
+  font-weight: 850;
+  line-height: 1.04;
+  letter-spacing: -3px;
+}
+
+.welcome-section h1 span {
+  color: #e66d4c;
+}
+
+.welcome-section > p {
+  max-width: 420px;
+  margin: 0;
+  color: #77766e;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.welcome-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+  color: #9b998f;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.meta-divider {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e66d4c;
+}
+
+/* EDITOR */
+
+.task-editor {
+  padding: 27px;
+  margin-bottom: 54px;
+  border: 1px solid #e7e4dc;
+  border-radius: 15px;
+  background: #fffefa;
+}
+
+.editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.editor-heading h2 {
+  margin: 10px 0 0;
+  color: #24231f;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.editor-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #fbe9e1;
+  color: #d85e3d;
+  font-size: 23px;
+}
+
+.editor-fields {
+  display: grid;
+  gap: 13px;
+}
+
+/* INPUTS */
+
+.form-item {
+  --background: #f8f7f3;
+  --color: #24231f;
+  --border-color: transparent;
+  --highlight-color-focused: #e66d4c;
+  --inner-padding-end: 15px;
+  --padding-start: 15px;
+
+  margin: 0;
+  border: 1px solid #eeece5;
+  border-radius: 9px;
+  box-shadow: none;
+}
+
+.form-item:focus-within {
+  border-color: #e6a18d;
+  --background: #fffefa;
+}
+
+.form-item ion-input,
+.form-item ion-textarea {
+  --color: #24231f;
+  --placeholder-color: #a29f95;
+  --placeholder-opacity: 1;
+  --padding-top: 13px;
+  --padding-bottom: 13px;
+  font-size: 13px;
+}
+
+.form-item ion-input::part(label),
+.form-item ion-textarea::part(label) {
+  margin-bottom: 8px;
+  color: #77766e;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+/* FORM ACTIONS */
+
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.form-actions ion-button {
+  min-height: 48px;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0;
+  --border-radius: 9px;
+  --box-shadow: none;
+}
+
+.form-actions .primary-action {
+  --background: #e66d4c;
+  --background-hover: #d95e3e;
+  --background-activated: #c95232;
+  --color: #ffffff;
+}
+
+.form-actions .cancel-action {
+  --color: #77766e;
+  --background: transparent;
+}
+
+/* TASKS HEADER */
+
+.tasks-section {
+  margin-top: 0;
+}
+
+.tasks-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.tasks-heading h2 {
+  max-width: 420px;
+  margin: 12px 0 0;
+  color: #24231f;
+  font-size: clamp(23px, 4vw, 29px);
+  font-weight: 850;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.heading-period {
+  color: #e66d4c;
+}
+
+.task-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 3px;
+}
+
+.task-count > span {
+  color: #24231f;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.task-count small {
+  color: #96948a;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* CUSTOM TASK ROWS */
+
+.tasks-list {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.task-row {
+  display: grid;
+  grid-template-columns: 28px 12px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 13px;
+  padding: 21px 12px;
+  border-top: 1px solid #e5e2d9;
+  background: transparent;
+  transition: background 180ms ease;
+}
+
+.task-row:last-child {
+  border-bottom: 1px solid #e5e2d9;
+}
+
+.task-number {
+  align-self: start;
+  padding-top: 3px;
+  color: #aaa79d;
+  font-size: 10px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.task-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  align-self: start;
+  margin-top: 4px;
+  border: 1px solid #d6a08e;
+  border-radius: 4px;
+  background: #fffefa;
+}
+
+.task-status span {
+  width: 5px;
+  height: 5px;
+  border-radius: 2px;
+  background: #e66d4c;
+}
+
+.task-information {
+  min-width: 0;
+}
+
+.task-information h3 {
+  margin: 0 0 6px;
+  color: #292822;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.55;
+  letter-spacing: -0.25px;
+  overflow-wrap: anywhere;
+}
+
+.task-information p {
+  margin: 0;
+  color: #858278;
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  align-self: start;
+  margin-top: -5px;
+}
+
+.task-actions ion-button {
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+  --border-radius: 8px;
+  --background: transparent;
+  --box-shadow: none;
+}
+
+.task-actions .edit-button {
+  --color: #77766e;
+}
+
+.task-actions .delete-button {
+  --color: #c56b58;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .task-row:hover {
+    background: #f0eee7;
+  }
+
+  .task-actions ion-button:hover {
+    --background: #e7e3da;
+  }
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+  padding: 38px 24px;
+  border: 1px dashed #dcd8ce;
+  border-radius: 12px;
+  background: #f1f0e9;
+  text-align: center;
+}
+
+.empty-illustration {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 17px;
+  border-radius: 17px;
+  background: #fbe9e1;
+  color: #d85e3d;
+  font-size: 28px;
+}
+
+.empty-illustration > span {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  border: 2px solid #f1f0e9;
+  border-radius: 50%;
+  background: #e66d4c;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.empty-state h3 {
+  margin: 0 0 9px;
+  color: #292822;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.empty-state ion-text {
+  display: block;
+  max-width: 310px;
+  margin: 0 auto;
+  color: #858278;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+.list-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 22px;
+  color: #aaa79d;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.footer-star {
+  color: #e66d4c;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+  .taskflow-toolbar {
+    --min-height: 65px;
+    --padding-start: 16px;
+    --padding-end: 16px;
+  }
+
+  .brand-title {
+    font-size: 20px;
+  }
+
+  .header-label {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .taskflow-container {
+    padding: 37px 18px 45px;
+  }
+
+  .welcome-section {
+    margin-bottom: 35px;
+  }
+
+  .welcome-section h1 {
+    font-size: 39px;
+    letter-spacing: -2px;
+  }
+
+  .welcome-section > p {
+    font-size: 13px;
+  }
+
+  .task-editor {
+    padding: 20px 16px;
+    margin-bottom: 43px;
+  }
+
+  .editor-heading h2 {
+    font-size: 19px;
+  }
+
+  .tasks-heading h2 {
+    font-size: 23px;
+  }
+
+  .task-row {
+    grid-template-columns: 20px 10px minmax(0, 1fr) auto;
+    gap: 9px;
+    padding: 18px 2px;
+  }
+
+  .task-information h3 {
+    font-size: 13px;
+  }
+
+  .task-information p {
+    font-size: 11px;
+  }
+
+  .task-actions {
+    gap: 0;
+  }
+
+  .task-actions ion-button {
+    width: 30px;
+    height: 32px;
+  }
+
+  .list-footer {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .task-row,
+  .task-actions ion-button {
+    transition: none;
+  }
+}
+
+
+/* Identidad visual de DailyFlow */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #24231f;
+  color: #e66d4c;
+  border-radius: 12px;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-size: 1.5rem;
+  font-weight: 750;
+  letter-spacing: -1px;
+  color: #24231f;
+}
+
+.brand-accent {
+  color: #e66d4c;
+}
+
+
+/* Resumen de tareas pendientes y realizadas */
+.task-summary {
+  margin: -12px 0 22px;
+  color: #77736c;
+  font-size: 0.85rem;
+}
+
+/* Etiqueta de estado */
+.task-state-label {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #fff0e8;
+  color: #bd5b3b;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* Estado completado */
+.task-completed .task-state-label {
+  background: #e2f4e8;
+  color: #25834d;
+}
+
+.task-completed .task-status span {
+  background: #25834d;
+}
+
+.task-completed .task-information h3 {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.task-completed .task-information p {
+  opacity: 0.65;
+}
+
+/* Botón para cambiar el estado */
+.task-icon-button.status-button {
+  color: #25834d;
+}
+
+.task-completed .task-icon-button.status-button {
+  color: #77736c;
+}
+
+/* Permite que las acciones se acomoden en pantallas pequeñas */
+.task-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+/* FUNCIONES NATIVAS: CÁMARA Y GPS */
+
+.native-features {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.native-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.native-action {
+  --border-color: #e6a18d;
+  --color: #d85e3d;
+  --border-radius: 9px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.photo-preview {
+  display: grid;
+  gap: 8px;
+  width: fit-content;
+  color: #77766e;
+  font-size: 11px;
+}
+
+.photo-preview img {
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #e7e4dc;
+}
+
+.location-preview {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #77766e;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.location-preview ion-icon {
+  color: #e66d4c;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ADJUNTOS DE LAS TAREAS */
+
+.task-attachment {
+  display: grid;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.task-photo {
+  width: 150px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 9px;
+  border: 1px solid #e7e4dc;
+}
+
+.task-attachment span,
+.task-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #77766e;
+  font-size: 11px;
+}
+
+.task-attachment ion-icon,
+.task-location ion-icon {
+  color: #e66d4c;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.task-location {
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
